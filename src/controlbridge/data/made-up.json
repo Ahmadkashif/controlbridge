@@ -1,0 +1,156 @@
+{
+ "about": "Two made-up rulebooks, written for this demo. No real company or standard uses them.",
+ "own": "Corner Shop Charter",
+ "book": "Harbour Office Rules",
+ "books": {
+  "Corner Shop Charter": {
+   "rules": [
+    {
+     "id": "S1",
+     "title": "",
+     "text": "When staff leave, take away their login and their badge the same day."
+    },
+    {
+     "id": "S2",
+     "title": "",
+     "text": "Customer files survive a fire or a broken computer."
+    },
+    {
+     "id": "S3",
+     "title": "",
+     "text": "Someone reviews the sign-in records and follows up on anything strange."
+    },
+    {
+     "id": "S4",
+     "title": "",
+     "text": "Suppliers tell us about a break-in within one day."
+    },
+    {
+     "id": "S5",
+     "title": "",
+     "text": "Computers run programs with the newest security updates."
+    },
+    {
+     "id": "S6",
+     "title": "",
+     "text": "People can recognise false messages that ask for a password."
+    }
+   ],
+   "links": []
+  },
+  "Harbour Office Rules": {
+   "rules": [
+    {
+     "id": "H-1",
+     "title": "Guest list for the office",
+     "text": "Keep a list of who may enter the office and the stock room. Remove a name on the day the person stops working here."
+    },
+    {
+     "id": "H-2",
+     "title": "Keys and badges",
+     "text": "Hand out keys and badges by name. Collect them on the last working day and change the lock when one is lost."
+    },
+    {
+     "id": "H-3",
+     "title": "Own login for each person",
+     "text": "Give each person a login of their own. Shared logins are not allowed."
+    },
+    {
+     "id": "H-4",
+     "title": "Strong sign-in",
+     "text": "Ask for a second proof, such as a code on a phone, when someone signs in from outside."
+    },
+    {
+     "id": "H-5",
+     "title": "Daily copies",
+     "text": "Copy the order files and the customer files every night to a second place."
+    },
+    {
+     "id": "H-6",
+     "title": "Practice getting copies back",
+     "text": "Twice a year, put the copied files back on a spare computer and check that they open."
+    },
+    {
+     "id": "H-7",
+     "title": "Fixes for programs",
+     "text": "Install security updates within two weeks. Install urgent ones within two days."
+    },
+    {
+     "id": "H-8",
+     "title": "Records of use",
+     "text": "Record who signed in, when, and which customer files were opened. Keep the records for a year."
+    },
+    {
+     "id": "H-9",
+     "title": "Reading the records",
+     "text": "Once a week, someone who doesn't run the computers reads the records and looks for strange behaviour."
+    },
+    {
+     "id": "H-10",
+     "title": "When something goes wrong",
+     "text": "Write down whom to call, who decides, and how customers are told after a break-in."
+    },
+    {
+     "id": "H-11",
+     "title": "Teaching",
+     "text": "Show new staff how to spot a false message, and repeat it each year."
+    },
+    {
+     "id": "H-12",
+     "title": "Outside helpers",
+     "text": "Before a supplier gets access, agree in writing how it protects customer files and how it reports a break-in."
+    }
+   ],
+   "links": [
+    [
+     "H-1",
+     "H-2"
+    ],
+    [
+     "H-1",
+     "H-3"
+    ],
+    [
+     "H-2",
+     "H-3"
+    ],
+    [
+     "H-3",
+     "H-4"
+    ],
+    [
+     "H-3",
+     "H-8"
+    ],
+    [
+     "H-5",
+     "H-6"
+    ],
+    [
+     "H-8",
+     "H-9"
+    ],
+    [
+     "H-9",
+     "H-10"
+    ],
+    [
+     "H-10",
+     "H-12"
+    ],
+    [
+     "H-10",
+     "H-6"
+    ],
+    [
+     "H-11",
+     "H-10"
+    ],
+    [
+     "H-4",
+     "H-12"
+    ]
+   ]
+  }
+ }
+}
