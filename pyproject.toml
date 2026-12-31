@@ -1,0 +1,25 @@
+[project]
+name = "controlbridge"
+version = "0.1.0"
+description = "Lists the rules in another security rulebook that ask for related things."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ahmad Kashif" }]
+dependencies = []
+
+[project.scripts]
+controlbridge = "controlbridge.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/controlbridge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
